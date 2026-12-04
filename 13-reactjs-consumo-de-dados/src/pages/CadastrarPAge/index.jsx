@@ -28,6 +28,29 @@ export default function Cadastrar(){
 
         //Formulário HTML
         return(
-            
+            <div>
+            <h1>Cadastrar Cliente</h1>
+            <p>Preencha os campos abaixo:</p>
+
+            <form onSubmit={cadastrarCliente}>
+                <label htmlFor="nome">Nome completo</label>
+                <input type="text" id='nome' onChange={event => setNome(event.target.value)}
+                placeholder='Ex.: Ana Silva'
+                required value={nome} />
+
+                   <label htmlFor="email">E-mail</label>
+                <input type="email" id='email' onChange={event => setEmail(event.target.value)}
+                placeholder='Ex.: ana@email.com'
+                required value={email} />
+
+                   <label htmlFor="telefone">Telefone</label>
+                <input type="telefone" id='telefone' onChange={event => setTelefone(event.target.value)}
+                placeholder='Ex.: 71 98754-4785'
+                required value={telefone} />
+
+                <button type='submit'>Cadastra</button>
+
+            </form>
+            </div>
         )
     }
