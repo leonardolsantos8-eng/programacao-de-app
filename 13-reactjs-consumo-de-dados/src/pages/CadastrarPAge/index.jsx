@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './styles.css'
 
-export default function Cadastrar(){
+export default function CadastrarPage(){
     
         const [nome, setNome] = useState('')
         const [email, setEmail] = useState('')
