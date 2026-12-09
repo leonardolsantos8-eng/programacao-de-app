@@ -14,7 +14,7 @@ export default function CadastrarPage(){
             setMensagem('')
             setErrorHandler('')
         try{
-            await api.post('/usuarios',{nome, email, telefone })
+            await api.post('/clientes',{nome, email, telefone })
             setNome('')
             setEmail('')
             setTelefone('')

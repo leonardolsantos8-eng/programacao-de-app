@@ -8,7 +8,7 @@ export default function UsuariosPage() {
   useEffect(() => {
     async function carregarDados() {
       try {
-        const response = await api.get('/usuarios')
+        const response = await api.get('/clientes')
         setUsuarios(response.data)
       } catch (error) {
         console.error('Erro ao buscar dados dos usuários:', error)
